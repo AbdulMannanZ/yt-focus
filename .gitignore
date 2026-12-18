@@ -1,0 +1,11 @@
+# Personal login session, cookies, and watch history (NEVER commit)
+data/
+
+# Local virtual environment and portable mpv binaries
+.venv/
+mpv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.db
